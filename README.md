@@ -155,6 +155,12 @@ expected. See [Limitations](#limitations).
 
 ## Limitations
 
+- **Pauses during printing:** a job sometimes stops for a while partway
+  through, then carries on and finishes normally. macOS prepares each page in
+  under a second, so the wait is on the printer's side. The printer may be
+  working through the full-color page data itself, or pausing to let ink dry.
+  The exact cause isn't confirmed yet. If the pauses bother you, try Quality
+  **Normal** instead of **Best**: it sends the printer less than half the data.
 - **Printing only:** this setup doesn't cover scanning or ink levels.
 - **Future macOS:** CUPS, the macOS print system, has deprecated printer
   description files like this one. They still work in macOS 27, but a future
