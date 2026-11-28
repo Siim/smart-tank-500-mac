@@ -1,0 +1,33 @@
+HP Smart Tank 500 series: color printing on a Mac (USB)
+=========================================================
+
+HP's software for this printer won't install on current macOS. This app sets
+the printer up for full color without it. It uses the printer's built-in
+AirPrint raster format and print filters that come with macOS.
+
+How to set it up
+1. Connect the printer to the Mac with the USB cable and switch it on.
+2. Double-click "HP Smart Tank 500 Color Setup". You can run it straight from
+   this window; there's no need to copy it anywhere. When macOS asks whether
+   to open an app downloaded from the internet, click Open.
+3. Click "Set Up Printer". If you're not an administrator on this Mac, macOS
+   asks for an administrator's name and password.
+4. Click "Print Test Page". If the color squares print in color, you're done.
+
+When you print, choose "HP Smart Tank 500 (Color)". macOS may have also added
+a black-and-white "HP Smart Tank 500 series" printer by itself. You can remove
+that one in System Settings > Printers & Scanners.
+
+Tips
+- Paper Type (Plain Paper / Glossy / Matte) and Quality are in the print
+  dialog. Match Paper Type to the paper that's loaded.
+- Always switch the printer off with its own Power button, not at the socket.
+  That lets it cover the printheads so they don't dry out and clog.
+
+To remove
+System Settings > Printers & Scanners > select "HP Smart Tank 500 (Color)"
+> click "-" (or right-click > Remove Printer).
+
+Source code, updates and help: https://github.com/Siim/smart-tank-500-mac
+
+Made by Haugas Development OU. Not made by or affiliated with HP.
